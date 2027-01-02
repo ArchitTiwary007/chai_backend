@@ -2,8 +2,8 @@
 
 //M-2(using promises!!)
 const asyncHandler = (requestHandler) => {
-    (requestHandler, res, next) => {
-        Promise.resolve(requestHandler,res,next).catch((err)=>next(err))
+    return (req, res, next) => {
+        Promise.resolve(req,res,next).catch((err)=>next(err))
     }
 }
 
